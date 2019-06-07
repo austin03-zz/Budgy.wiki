@@ -1,1 +1,1 @@
-Welcome to the Freedom-Finance wiki!
+Welcome to the Budgy wiki!
